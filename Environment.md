@@ -1,1 +1,0 @@
-Since you downloaded Laravel Zoom via Composer, an `.env` file will already have been generated for you. Use it to set some basic application variables.
