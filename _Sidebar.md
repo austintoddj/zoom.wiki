@@ -1,4 +1,6 @@
 * [Home](https://github.com/austintoddj/laravel-zoom/wiki)
 * [Getting Started](https://github.com/austintoddj/laravel-zoom/wiki/Getting-Started)
+- [Installation](https://github.com/austintoddj/laravel-zoom/wiki/Getting-Started#installation)
+- [Environment](https://github.com/austintoddj/laravel-zoom/wiki/Getting-Started#environment)
 * [Directory Structure](https://github.com/austintoddj/laravel-zoom/wiki/Directory-Structure)
 * [Features](https://github.com/austintoddj/laravel-zoom/wiki/Features)
