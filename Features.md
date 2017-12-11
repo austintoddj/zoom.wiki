@@ -4,6 +4,8 @@ Setting secure headers can be done by modifying `config/secure-headers.php` to f
 
 ## Laravel Debugbar
 
+The Laravel Debugbar by [Barry vd. Heuvel](https://laravel-news.com/artisan-files-barry-vd-heuvel) is a package that allows you to quickly and easily keep tabs on your application during development. With a simple installation and powerful features, the [Debugbar package](https://github.com/barryvdh/laravel-debugbar) is one of the cornerstone packages for Laravel.
+
 ## Laravel IDE Helper
 
 ## Activity Log
