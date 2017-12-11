@@ -2,4 +2,4 @@
 <br>
 Created and maintained by **Todd Austin**.
 <br>
-[Blog](https://toddaustin.io/essays) | [Email](mailto:austin.todd.j@gmail.com) | [Github](https://github.com/austintoddj) | [Twitter](https://twitter.com/austintoddj)
+[Blog](https://toddaustin.io/essays) | [Email](mailto:austin.todd.j@gmail.com) | [Github @austintoddj](https://github.com/austintoddj) | [Twitter @austintoddj](https://twitter.com/austintoddj)
