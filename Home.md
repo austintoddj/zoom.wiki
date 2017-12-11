@@ -1,11 +1,11 @@
-<p align="center"><img src="https://github.com/austintoddj/laravel-zoom/blob/master/resources/assets/admin/img/laravel-zoom.svg" height="46"></p>
+<br><p align="center"><img src="https://github.com/austintoddj/laravel-zoom/blob/master/resources/assets/admin/img/laravel-zoom.svg" height="46"></p>
 
 <p align="center">
 <a href="https://travis-ci.org/austintoddj/laravel-zoom"><img src="https://travis-ci.org/austintoddj/laravel-zoom.svg" alt="Build Status"></a>
 <a href="https://packagist.org/packages/austintoddj/laravel-zoom"><img src="https://poser.pugx.org/austintoddj/laravel-zoom/d/total.svg" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/austintoddj/laravel-zoom"><img src="https://poser.pugx.org/austintoddj/laravel-zoom/v/stable.svg" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/austintoddj/laravel-zoom"><img src="https://poser.pugx.org/austintoddj/laravel-zoom/license.svg" alt="License"></a>
-</p>
+</p><br>
 
 1. [What is Laravel Zoom?]()
 2. [What is Laravel Zoom for?]()
