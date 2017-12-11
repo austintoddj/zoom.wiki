@@ -1,4 +1,3 @@
-<br><br>
 <p align="center"><img src="https://github.com/austintoddj/laravel-zoom/blob/master/resources/assets/admin/img/laravel-zoom.svg" height="46"></p>
 
 <p align="center">
@@ -7,6 +6,8 @@
 <a href="https://packagist.org/packages/austintoddj/laravel-zoom"><img src="https://poser.pugx.org/austintoddj/laravel-zoom/v/stable.svg" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/austintoddj/laravel-zoom"><img src="https://poser.pugx.org/austintoddj/laravel-zoom/license.svg" alt="License"></a>
 </p>
+
+<br>
 
 ## Overview
 
