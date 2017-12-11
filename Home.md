@@ -7,6 +7,9 @@
 <a href="https://packagist.org/packages/austintoddj/laravel-zoom"><img src="https://poser.pugx.org/austintoddj/laravel-zoom/license.svg" alt="License"></a>
 </p>
 
+1. [What is Laravel Zoom?]()
+2. [What is Laravel Zoom for?]()
+
 ## Overview
 
 The purpose behind creating Laravel Zoom was to pre-configure my go-to framework and standardize the usual directory structure, packages, and dependencies that I would include in nearly every project. At the end of the day, this is *my* boilerplate which fits my needs and preferences. Everyone has their own unique way to set up their application. Feel free to fork it, copy it, or learn from it.
