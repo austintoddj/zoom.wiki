@@ -8,9 +8,9 @@
 </p><br>
 
 1. [What is Laravel Zoom?](https://github.com/austintoddj/laravel-zoom/wiki#what-is-laravel-zoom)
-2. [What is Laravel Zoom for?]()
-3. [What problem does Laravel Zoom solve?]()
-4. [Who should use Laravel Zoom?]()
+2. [What is Laravel Zoom for?](https://github.com/austintoddj/laravel-zoom/wiki#what-is-laravel-zoom-for)
+3. [What problem does Laravel Zoom solve?](https://github.com/austintoddj/laravel-zoom/wiki#what-problem-does-laravel-zoom-solve)
+4. [Who should use Laravel Zoom?](https://github.com/austintoddj/laravel-zoom/wiki#who-should-use-laravel-zoom)
 
 ## What is Laravel Zoom?
 
