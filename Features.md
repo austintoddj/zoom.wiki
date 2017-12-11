@@ -8,6 +8,8 @@ The Laravel Debugbar by [Barry vd. Heuvel](https://laravel-news.com/artisan-file
 
 ## Laravel IDE Helper
 
+This package generates a file that your IDE understands, so it can provide accurate autocompletion. Generation is done based on the files in your project, so they are always up-to-date. Read more about this package from the [official documentation](https://github.com/barryvdh/laravel-ide-helper).
+
 ## Activity Log
 
 When you run `php artisan migrate` for the first time, an `activity_log` table will be created for you. Read more from the [official documentation](https://docs.spatie.be/laravel-activitylog/v1/introduction) on basic or advanced usage.
