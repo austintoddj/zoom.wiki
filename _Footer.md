@@ -1,5 +1,4 @@
-Laravel Zoom is open-sourced software licensed under the [MIT license](http://opensource.org/licenses/MIT).
-<hr>
+**Laravel Zoom is open-sourced software licensed under the [MIT license](http://opensource.org/licenses/MIT).**
 
 **Created and maintained by Todd Austin.**
 
