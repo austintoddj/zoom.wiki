@@ -1,6 +1,6 @@
 ## PHP Secure Headers
 
-Setting secure headers can be done by modifying `config/secure-headers.php` to fit your needs. Read more from the [official documentation](https://github.com/BePsvPT/secure-headers).
+Setting secure headers can be done by modifying `config/secure-headers.php` to fit your needs. Read more about this package from the [official documentation](https://github.com/BePsvPT/secure-headers).
 
 ## Laravel Debugbar
 
