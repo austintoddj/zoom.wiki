@@ -21,7 +21,3 @@ The purpose behind creating Laravel Zoom was to pre-configure my go-to framework
 ## What problem does Laravel Zoom solve?
 
 ## Who should use Laravel Zoom?
-
-## License
-
-Laravel Zoom is open-sourced software licensed under the [MIT license](http://opensource.org/licenses/MIT).
