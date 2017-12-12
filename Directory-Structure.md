@@ -8,9 +8,11 @@ Views can be found in `resources/views`. As a rule of thumb, I try to keep a cle
 
 ## Controllers
 
+Controllers are located within `app/Http/Controllers`. I always try to keep my controllers as lightweight and as possible.
+
 ## Routes
 
-Laravel splits up routes between the `api`, `channels`, `console`, and `web`. Laravel Zoom takes this one step further and provides specific public and admin route files. Add new routes however you normally would. This is just a way to keep a more clean and concise `routes` file.
+Laravel splits up routes between the `api`, `channels`, `console`, and `web`. Laravel Zoom takes this one step further and provides specific `public` and `admin` route files. Add new routes however you normally would. This is just a way to keep your sanity should your application become large over time.
 
 ## Assets
 
