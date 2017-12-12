@@ -4,6 +4,5 @@
 <p align="center">
 Created and maintained by Todd Austin.
 <br>
-<br>
-[Github @austintoddj](https://github.com/austintoddj) | [Twitter @austintoddj](https://twitter.com/austintoddj)
+<a href="https://github.com/austintoddj">Github</a> | <a href="https://twitter.com/austintoddj">Twitter</a>
 </p>
