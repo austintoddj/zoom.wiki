@@ -8,7 +8,7 @@ Views can be found in `resources/views`. As a rule of thumb, I try to keep a cle
 
 ## Controllers
 
-Controllers are located within `app/Http/Controllers`. I always try to keep my controllers as lightweight and as possible.
+Controllers are located within `app/Http/Controllers` and are kept as lightweight and as possible.
 
 ## Routes
 
