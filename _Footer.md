@@ -3,4 +3,7 @@
 </p>
 <p align="center">
 Created and maintained by Todd Austin.
+<br>
+<br>
+[Github @austintoddj](https://github.com/austintoddj) | [Twitter @austintoddj](https://twitter.com/austintoddj)
 </p>
