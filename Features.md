@@ -12,11 +12,11 @@ This package generates a file that your IDE understands, so it can provide accur
 
 ## Activity Log
 
-When you run `php artisan migrate` for the first time, an `activity_log` table will be created for you. Read more from the [official documentation](https://docs.spatie.be/laravel-activitylog/v1/introduction) on basic or advanced usage.
+When you run `php artisan migrate` for the first time, an `activity_log` table will be created for you. Out of the box, Laravel Zoom will track successful user logins, failed user logins, and user information updates. Read more from the [official documentation](https://docs.spatie.be/laravel-activitylog/v1/introduction) on basic or advanced usage.
 
 ## User Authentication & Registration
 
-Not every application will require users to register. You can toggle this feature by setting `APP_REGISTRATION` to either `true` or `false` in your `.env`  file.
+Not every application will require users to register. You can toggle this feature by setting `APP_REGISTRATION` to either `true` or `false` in your `.env`  file. 
 
 ## Google Analytics
 
