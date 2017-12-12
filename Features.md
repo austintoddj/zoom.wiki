@@ -20,4 +20,4 @@ Not every application will require users to register. You can toggle this featur
 
 ## Google Analytics
 
-The script to begin tracking page views on has been created at `resources/views/public/components/analytics/tracking.blade.php`. You'll need to set up a web property on <a href="https://www.google.com/analytics/#?modal_active=none">Google Analytics</a> and then enter your tracking ID in the `.env` file. If you don't need this feature enabled, just leave the `GOOGLE_ANALYTICS` variable set to `null`.
+The script to begin tracking page views on has already been created for you at `resources/views/public/components/analytics/tracking.blade.php`. You'll need to set up a web property on <a href="https://www.google.com/analytics/#?modal_active=none">Google Analytics</a> and then enter your tracking ID in the `.env` file. If you don't need this feature enabled, just leave the `GOOGLE_ANALYTICS` variable set to `null`.
