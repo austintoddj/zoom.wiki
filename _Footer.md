@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
 <b>
 Laravel Zoom is open-sourced software licensed under the <a href="http://opensource.org/licenses/MIT">MIT license</a>.
 <br>
