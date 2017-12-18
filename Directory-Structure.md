@@ -24,4 +24,4 @@ The `resources/assets/admin` and `resources/assets/public` directories are self-
 yarn && yarn dev
 ```
 
-The compiled assets are already being referenced in the different layout files, so unless you want to change the naming conventions or add more assets, you'll be good to go.
+The compiled assets are already being referenced in the different layout files, so unless you want to change the naming conventions or add more files, you'll be all set.
