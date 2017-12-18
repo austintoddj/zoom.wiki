@@ -16,7 +16,7 @@ Laravel splits up routes between the `api`, `channels`, `console`, and `web`. La
 
 ## Assets
 
-Like the rest of this application, assets are broken up into `public` and `admin` directories. Laravel Zoom includes [Bootstrap 4](https://v4-alpha.getbootstrap.com) but does not use a JavaScript framework.
+Like the rest of this application, assets are broken up into `public` and `admin` directories. Laravel Zoom includes [Bootstrap 4](https://v4-alpha.getbootstrap.com) but does not come bundled with a JavaScript framework.
 
 The `resources/assets/sass`, `resources/assets/js` and `resources/assets/img` directories are self-explanatory and can be customized to fit your needs. [Laravel Mix](https://laravel.com/docs/5.5/mix) has been included in `package.json`, so all you need to do is run the following commands to compile your assets:
 
