@@ -8,7 +8,7 @@ Views can be found in `resources/views`. As a rule of thumb, I try to keep a cle
 
 ## Controllers
 
-Controllers are located within `app/Http/Controllers` and are kept as lightweight and as possible.
+Controllers are located within `app/Http/Controllers` and are kept as lightweight and as possible by primarily adhering to [CRUD methodology](https://laravel.com/docs/5.5/controllers#resource-controllers) or [single actions](https://laravel.com/docs/5.5/controllers#single-action-controllers).
 
 ## Routes
 
