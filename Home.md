@@ -24,6 +24,12 @@ Laravel Zoom can be used for any [Laravel](https://laravel.com/) application. Th
 
 ## What problem does Laravel Zoom solve?
 
+Every application you create will be different. But they can inherit from the same basic setup and include some important security and authentication features out of the box.
 
+The real benefit of maintaining your very own boilerplate is that you continually build off your experience and can constantly improve the level at which you develop. You don't have to re-create the wheel every time by organizing assets, pulling in the same old default packages, or even forgetting about one along the way.
 
 ## Who should use Laravel Zoom?
+
+Anyone who values the [features](https://github.com/austintoddj/laravel-zoom/wiki/Features) that Laravel Zoom offers. There is always room for improvement and growth, so this project will mature over time. Even just looking at this as a learning exercise and then creating your own boilerplate is worthwhile.
+
+Development takes time, so do yourself the favor of saving a bit at the beginning by using Laravel Zoom.
