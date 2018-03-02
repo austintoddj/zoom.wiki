@@ -14,7 +14,7 @@ This package generates a file that your IDE understands, so it can provide accur
 
 Authentication through Facebook, Twitter, Google, or Github can be toggled by setting `SOCIALITE` to either `true` or `false` in your `.env` file.
 
-Once you turn on this feature, you'll need to add credentials for the OAuth services your application utilizes. These can be set in your `.env` file. If you choose to exclude one service or another, just leave its values set to `null`. Read more from the [official documentation](https://laravel.com/docs/5.5/socialite) for a deep dive into this package.
+Once you turn on this feature, you'll need to add credentials for the OAuth services your application utilizes. These can be set in your `.env` file. If you choose to exclude one service or another, just leave its values set to `null`. Read more from the [official documentation](https://laravel.com/docs/5.6/socialite) for a deep dive into this package.
 
 ## Activity Log
 
