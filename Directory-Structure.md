@@ -12,11 +12,11 @@ The `app/Entities` directory contains specific table definitions for the applica
 
 ## Interfaces
 
-The `app/Interfaces` directory contains signature methods that tie Entities and Repositories together.
+The `app/Interfaces` directory contains signature methods that tie [Entities](#Entities) and [Repositories](#Repositories) together.
 
 ## Repositories
 
-The `app/Repositories` directory contains all the database queries defined in the Interfaces directory.
+The `app/Repositories` directory contains all the database queries defined in the [Interfaces](#Interfaces) directory.
 
 ## Views
 
