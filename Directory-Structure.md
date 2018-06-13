@@ -1,10 +1,26 @@
-## Models
+## Commands
 
-Eloquent models for this application are kept in `app/Models`. If you choose to utilize the [Artisan](https://laravel.com/docs/5.6/artisan) command to generate new models, they'll be placed by default simply in the `app` directory. To maintain consistency, just move the new file into the `Models` directory and update it's namespace.
+A `builder:resource` command will help generate the underlying structure needed for extending your application. Run the following command to create an entity, interface and repository for a specific class:
+
+```php
+php artisan builder:resource {class} {namespace} {table}
+```
+
+## Entities
+
+The `app/Entities` directory contains specific table definitions for the application. Here is where you can provide table names, fillable properties and relationships.
+
+## Interfaces
+
+The 'app/Interfaces' directory contains signature methods that tie Entities and Repositories together.
+
+## Repositories
+
+The `app/Repositories` directory contains all the database queries defined in the Interfaces directory.
 
 ## Views
 
-Views can be found in `resources/views`. As a rule of thumb, I try to keep a clear separation of concerns when it comes to the public facing and backend sections of the application. Add layouts, pages, or components as needed to fit your style of developing.
+Views can be found in `resources/views`. As a rule of thumb, I try to keep a clear separation of concerns when it comes to the public facing and backend sections of the application. Add layouts, pages, or components as needed to fit your development style.
 
 ## Controllers
 
