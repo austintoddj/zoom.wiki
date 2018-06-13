@@ -2,7 +2,7 @@
 
 A `builder:resource` command will help generate the underlying structure needed for extending your application. Run the following command to create an entity, interface and repository for a specific class:
 
-```php
+```sh
 php artisan builder:resource {class} {namespace} {table}
 ```
 
