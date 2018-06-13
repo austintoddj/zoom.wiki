@@ -12,7 +12,7 @@ The `app/Entities` directory contains specific table definitions for the applica
 
 ## Interfaces
 
-The 'app/Interfaces' directory contains signature methods that tie Entities and Repositories together.
+The `app/Interfaces` directory contains signature methods that tie Entities and Repositories together.
 
 ## Repositories
 
