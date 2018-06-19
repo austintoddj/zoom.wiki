@@ -16,10 +16,6 @@ Authentication through Facebook, Twitter, Google, or Github can be toggled by se
 
 Once you turn on this feature, you'll need to add credentials for the OAuth services your application utilizes. These can be set in your `.env` file. If you choose to exclude one service or another, just leave its values set to `null`. Read more from the [official documentation](https://laravel.com/docs/5.6/socialite) for a deep dive into this package.
 
-## Activity Log
-
-When you run `php artisan migrate` for the first time, an `activity_log` table will be created for you. Out of the box, Laravel Zoom will track successful user logins, failed user logins, and user information updates. Read more from the [official documentation](https://docs.spatie.be/laravel-activitylog/v1/introduction) on basic or advanced usage.
-
 ## User Authentication & Registration
 
 Not every application will require users to register. You can toggle this feature by setting `APP_REGISTRATION` to either `true` or `false` in your `.env`  file. 
