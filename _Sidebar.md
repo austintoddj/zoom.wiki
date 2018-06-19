@@ -16,6 +16,5 @@
     - [Laravel Debugbar](https://github.com/austintoddj/laravel-zoom/wiki/Features#laravel-debugbar)
     - [Laravel IDE Helper](https://github.com/austintoddj/laravel-zoom/wiki/Features#laravel-ide-helper)
     - [Laravel Socialite](https://github.com/austintoddj/laravel-zoom/wiki/Features#laravel-socialite)
-    - [Activity Log](https://github.com/austintoddj/laravel-zoom/wiki/Features#activity-log)
     - [User Authentication & Registration](https://github.com/austintoddj/laravel-zoom/wiki/Features#user-authentication--registration)
     - [Google Analytics](https://github.com/austintoddj/laravel-zoom/wiki/Features#google-analytics)
